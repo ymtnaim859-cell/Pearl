@@ -1,0 +1,141 @@
+
+    body{
+        margin: 0;
+          font-family: "Montserrat", sans-serif;
+    }
+    .header{
+        background-color: rgb(106, 106, 106); 
+       display:flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 25px;
+    }
+    .logo{
+        width: 100px;
+    }
+    
+    .header-links a {
+        color: rgb(0, 0, 0);
+        padding: 10px 20px;
+        text-decoration: none;
+    }
+    .header-links a:hover {
+        background-color:rgb(255, 0, 0) ;
+        border-radius: 15px;
+    }
+    .btn {
+        background-color:rgb(0, 0, 0) ;
+        color: rgb(255, 0, 0);
+        border: none;
+        border-radius: 15px;
+        padding: 8px 18px;
+
+    }
+    .btn :hover{
+         background-color: rgb(0, 0, 0);
+        border-radius: 15px;
+    }
+    .landing_page{
+        
+        background-color: rgb(106, 106, 106);
+        display: flex;
+        justify-content: space-between;
+        padding: 25px 50px;
+        align-items: center;
+        color: black;
+        border-radius: 0 0 50px 50px ;
+        
+    }
+    .landing-page-section {
+        width: 500px ;
+    }
+    .landing_page_search input{
+        border-radius:50px;
+        border: none;
+        outline: none;
+        height: 30px;
+        padding: 0px 10px ;
+        
+    }
+    .landing_page_search button{
+        position: absolute;
+        left: 200px;
+        height: 30px;
+
+    }
+    .landing-page-image-containter img{
+        border-radius: 20px;
+        width: 480px;
+    }
+
+    .list-container {
+        padding: 25px 25px;
+    }
+
+    .list-container span{
+        color:red;
+        text-transform: uppercase;
+        
+    }
+
+    .list-of-laptops{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .list-of-laptops h2{
+        margin-top: 0;
+    }
+
+    .list-cards {
+        display: flex;
+        gap: 12px;
+    }
+
+    .card {
+        width: 290px;
+        height: 375px;
+        background-color: lightgray;
+        border-radius:20px;
+    }
+    .card .thumb {
+        border-radius: 20px 20px 0 0;
+    }
+    .card-info{
+        display: flex;
+        justify-content: space-between;
+        padding: 5px 25px;
+        align-items: center;
+
+    } 
+
+    .card-info img{
+        width: 45px;
+    }
+
+    .ground{
+        background-color: gray;
+     padding: 25px 25px;
+     border-radius: 25px 25px;
+     
+    }
+
+    .ground span{
+             color:rgb(0, 0, 0);
+        text-transform: uppercase;
+        
+    }
+
+    .list-of-accessoris {
+       display: flex;
+        justify-content: space-between;
+        align-items: center;  
+    } 
+
+    .list-of-accessoris h2 {
+         margin-top: 0;
+         color: snow;
+    }
+
+    
